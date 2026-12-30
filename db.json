@@ -1,0 +1,13 @@
+{
+  "users": [
+    {
+      "name": "SALIM",
+      "email": "salim@gmail.com",
+      "password": "1234567890",
+      "cart": [],
+      "id": "2urM2nGZJdk"
+    }
+  ],
+  "products": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}
